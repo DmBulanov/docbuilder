@@ -1,0 +1,97 @@
+{
+  "menu_title": "Ходатайство об участии в онлайн-заседании",
+  "title": "Ходатайство об участии в онлайн‑заседании (АО «Инфотек‑Балтика М»)",
+  "preview_text": "«{{day}}» {{month}} 2025 г.\nСуд: {{court}}\nДело № {{case_N}}; судья: {{judge}}\nЗаседание: {{date_hearing}} в {{hours}}:{{mins}} (определение от {{date_court_assignment}})\nПредставитель: {{name_representative}}",
+  "sections": [
+    {
+      "title": "Дата и Наименование суда",
+      "fields": [
+        {
+          "name": "day",
+          "label": "День (число)",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "month",
+          "label": "Месяц (словом)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "court",
+          "label": "Наименование суда",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preview": "«{{day}}» {{month}} 2025 г. Арбитражный суд {{court}}."
+    },
+    {
+      "title": "Реквизиты дела",
+      "fields": [
+        {
+          "name": "case_N",
+          "label": "Номер дела",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "judge",
+          "label": "Судья (Ф.И.О.)",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preview": "Дело № {{case_N}}, судья: {{judge}}."
+    },
+    {
+      "title": "Назначение заседания",
+      "fields": [
+        {
+          "name": "date_court_assignment",
+          "label": "Дата определения суда (дд.мм.гггг)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "date_hearing",
+          "label": "Дата заседания (дд.мм.гггг)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "hours",
+          "label": "Часы",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "mins",
+          "label": "Минуты",
+          "type": "number",
+          "required": true
+        }
+      ],
+      "preview": "Определение от {{date_court_assignment}}. Заседание {{date_hearing}} в {{hours}}:{{mins}}."
+    },
+    {
+      "title": "Представитель",
+      "fields": [
+        {
+          "name": "name_representative",
+          "label": "Ф.И.О. представителя",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preview": "Представитель: {{name_representative}}."
+    },
+    {
+      "title": "Приложения",
+      "kind": "attachments",
+      "fields": [],
+      "preview": ""
+    }
+  ]
+}
